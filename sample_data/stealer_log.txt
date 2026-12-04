@@ -1,0 +1,17 @@
+===============
+URL: https://vpn.acme.example/login
+Username: j.dupont@acme.example
+Password: Vpn!Acces2025
+===============
+URL: https://shop.globex.example/account
+USER: m.leroy@globex.example
+PASS: Chat1234
+===============
+URL: https://www.unrelated.example/
+Username: someone@unrelated.example
+Password: nothing
+===============
+URL: https://sso.acme.example/login
+Username: test@acme.example
+Password: MonMotDePasse
+===============

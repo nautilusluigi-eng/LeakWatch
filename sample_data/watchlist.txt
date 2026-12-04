@@ -1,0 +1,3 @@
+# Domaines surveillés (un par ligne). Les domaines en .example sont réservés aux tests.
+acme.example
+globex.example

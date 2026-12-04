@@ -1,0 +1,4 @@
+rapport.json
+rapport.csv
+__pycache__/
+.pytest_cache/

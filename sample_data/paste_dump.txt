@@ -1,0 +1,7 @@
+--- dump fictif généré pour les tests (aucune donnée réelle) ---
+alice.martin@acme.example:Soleil2024!
+bob@othercorp.example:azerty123
+c.durand@globex.example;MotDePasse#9
+d.petit@gmail.example|qwerty
+contact: rh@acme.example (adresse trouvée sur un forum)
+test@acme.example:Bonjour123
